@@ -1,3 +1,5 @@
+Deprecated: local session import, transcript analysis, and session replay now live in [tuneloop/tuneloop](https://github.com/tuneloop/tuneloop.)
+
 # tuneloop
 
 Local analytics for your AI coding sessions. **Understand and improve your
